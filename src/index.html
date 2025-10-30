@@ -16,7 +16,7 @@
       <p class="font-serif font-bold">CONTACT US</p>
     </header>
 
-    <main class="flex-grow">
+    <main class="grow">
       <section class="block px-10 py-6">
         <img
           src="../images/Turnover001.png"
@@ -39,99 +39,7 @@
           />
         </section> -->
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          <!-- Product Card 1 -->
-          <div
-            class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300"
-          >
-            <div class="bg-gray-200 h-64 flex items-center justify-center">
-              <span class="text-gray-400 font-serif">Product Image</span>
-            </div>
-            <div class="p-5">
-              <h3 class="font-serif font-bold text-xl mb-2">Product Name</h3>
-              <p class="text-gray-600 text-sm mb-4">
-                Brief product description goes here
-              </p>
-              <div class="flex justify-between items-center">
-                <span class="font-bold text-lg">$99.00</span>
-                <button
-                  class="bg-black px-4 py-2 rounded-full font-serif font-bold text-amber-50"
-                >
-                  Add to Cart
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Product Card 2 -->
-          <div
-            class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300"
-          >
-            <div class="bg-gray-200 h-64 flex items-center justify-center">
-              <span class="text-gray-400 font-serif">Product Image</span>
-            </div>
-            <div class="p-5">
-              <h3 class="font-serif font-bold text-xl mb-2">Product Name</h3>
-              <p class="text-gray-600 text-sm mb-4">
-                Brief product description goes here
-              </p>
-              <div class="flex justify-between items-center">
-                <span class="font-bold text-lg">$129.00</span>
-                <button
-                  class="bg-black px-4 py-2 rounded-full font-serif font-bold text-amber-50"
-                >
-                  Add to Cart
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Product Card 3 -->
-          <div
-            class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300"
-          >
-            <div class="bg-gray-200 h-64 flex items-center justify-center">
-              <span class="text-gray-400 font-serif">Product Image</span>
-            </div>
-            <div class="p-5">
-              <h3 class="font-serif font-bold text-xl mb-2">Product Name</h3>
-              <p class="text-gray-600 text-sm mb-4">
-                Brief product description goes here
-              </p>
-              <div class="flex justify-between items-center">
-                <span class="font-bold text-lg">$149.00</span>
-                <button
-                  class="bg-black px-4 py-2 rounded-full font-serif font-bold text-amber-50"
-                >
-                  Add to Cart
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Product Card 4 -->
-          <div
-            class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300"
-          >
-            <div class="bg-gray-200 h-64 flex items-center justify-center">
-              <span class="text-gray-400 font-serif">Product Image</span>
-            </div>
-            <div class="p-5">
-              <h3 class="font-serif font-bold text-xl mb-2">Product Name</h3>
-              <p class="text-gray-600 text-sm mb-4">
-                Brief product description goes here
-              </p>
-              <div class="flex justify-between items-center">
-                <span class="font-bold text-lg">$79.00</span>
-                <button
-                  class="bg-black px-4 py-2 rounded-full font-serif font-bold text-amber-50"
-                >
-                  Add to Cart
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
+        <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"></div>
       </section>
     </main>
 
@@ -146,5 +54,6 @@
     <script>
       document.getElementById("year").textContent = new Date().getFullYear();
     </script>
+    <script type="module" src="./renderProducts.js"></script>
   </body>
 </html>
