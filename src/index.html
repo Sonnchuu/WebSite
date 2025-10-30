@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <header
+      class="flex flex-row justify-between items-center px-10 h-24 sticky rounded-b-3xl shadow-sm"
+    >
+      <p class="font-serif font-bold">NEW</p>
+      <p class="font-serif font-bold">CATALOG</p>
+      <h1 class="font-serif font-bold text-4xl">TURNOVER</h1>
+      <p class="font-serif font-bold">SALE</p>
+      <p class="font-serif font-bold">CONTACT US</p>
+    </header>
+
+    <main class="flex-grow">
+      <section class="block px-10 py-6">
+        <img
+          src="../images/Turnover001.png"
+          alt="Turnover Image"
+          class="w-full h-[900px] object-cover rounded-3xl shadow-lg"
+        />
+      </section>
+
+      <!-- Product Cards Section -->
+      <section class="px-10 py-12">
+        <h2 class="font-serif font-bold text-3xl mb-8 text-center">
+          Featured Products
+        </h2>
+
+        <!-- <section class="block px-10 py-6">
+          <img
+            src="../images/photo1.jpg"
+            alt="Turnover Image"
+            class="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 size="
+          />
+        </section> -->
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Product Card 1 -->
+          <div
+            class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300"
+          >
+            <div class="bg-gray-200 h-64 flex items-center justify-center">
+              <span class="text-gray-400 font-serif">Product Image</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-serif font-bold text-xl mb-2">Product Name</h3>
+              <p class="text-gray-600 text-sm mb-4">
+                Brief product description goes here
+              </p>
+              <div class="flex justify-between items-center">
+                <span class="font-bold text-lg">$99.00</span>
+                <button
+                  class="bg-black px-4 py-2 rounded-full font-serif font-bold text-amber-50"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 2 -->
+          <div
+            class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300"
+          >
+            <div class="bg-gray-200 h-64 flex items-center justify-center">
+              <span class="text-gray-400 font-serif">Product Image</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-serif font-bold text-xl mb-2">Product Name</h3>
+              <p class="text-gray-600 text-sm mb-4">
+                Brief product description goes here
+              </p>
+              <div class="flex justify-between items-center">
+                <span class="font-bold text-lg">$129.00</span>
+                <button
+                  class="bg-black px-4 py-2 rounded-full font-serif font-bold text-amber-50"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 3 -->
+          <div
+            class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300"
+          >
+            <div class="bg-gray-200 h-64 flex items-center justify-center">
+              <span class="text-gray-400 font-serif">Product Image</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-serif font-bold text-xl mb-2">Product Name</h3>
+              <p class="text-gray-600 text-sm mb-4">
+                Brief product description goes here
+              </p>
+              <div class="flex justify-between items-center">
+                <span class="font-bold text-lg">$149.00</span>
+                <button
+                  class="bg-black px-4 py-2 rounded-full font-serif font-bold text-amber-50"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 4 -->
+          <div
+            class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300"
+          >
+            <div class="bg-gray-200 h-64 flex items-center justify-center">
+              <span class="text-gray-400 font-serif">Product Image</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-serif font-bold text-xl mb-2">Product Name</h3>
+              <p class="text-gray-600 text-sm mb-4">
+                Brief product description goes here
+              </p>
+              <div class="flex justify-between items-center">
+                <span class="font-bold text-lg">$79.00</span>
+                <button
+                  class="bg-black px-4 py-2 rounded-full font-serif font-bold text-amber-50"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="py-8 px-10 mt-auto bg-white">
+      <div
+        class="border-t border-gray-800 pt-6 text-sm text-gray-500 text-center"
+      >
+        © <span id="year"></span> TURNOVER. All rights reserved.
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
